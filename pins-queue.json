@@ -2154,5 +2154,59 @@
     "date": "2026-11-30",
     "pin_url": "",
     "description": "A wrapped front tilts the optical axis away from the line of sight, and both off-axis power error and prism grow quickly with wrap angle and prescription strength. Face-form and pantoscopic tilt are fed into the surfacing calculation, so the same Rx is not the same lens in a flat frame."
+  },
+  {
+    "title": "Flicker You Cannot See: Temporal Light Modulation and Eye Strain",
+    "image": "pins-batch/pin-403-flicker.jpg",
+    "link": "https://teenyoun.com/articles/flicker-you-cannot-see-temporal-light-modulation-and-eye-strain.html",
+    "status": "pending",
+    "date": "2026-12-01",
+    "pin_url": "",
+    "description": "A lamp pulsing above roughly 100 Hz looks steady, but modulation depth still drives the ripple. Percent flicker and flicker index describe how far the light swings, and a tint changes none of it, because the problem is timing rather than brightness."
+  },
+  {
+    "title": "What Lives in Your Glasses Case: Biofilm, Grit and Micro-Abrasion",
+    "image": "pins-batch/pin-404-glasses-case.jpg",
+    "link": "https://teenyoun.com/articles/what-lives-in-your-glasses-case-biofilm-grit-and-micro-abrasion.html",
+    "status": "pending",
+    "date": "2026-12-01",
+    "pin_url": "",
+    "description": "A closed case stays warm and damp, which is exactly what the lining's fabric nap needs to hold skin oils and let biofilm settle in. Grit caught there is harder than most coatings, so the abrasion is mechanical, and a coating stack a few microns thick does not survive it."
+  },
+  {
+    "title": "What a Magnifier's X Number Does Not Tell You: Power, Distance and Field",
+    "image": "pins-batch/pin-405-magnifier.jpg",
+    "link": "https://teenyoun.com/articles/what-a-magnifier-s-x-number-does-not-tell-you-power-distance-and-field.html",
+    "status": "pending",
+    "date": "2026-12-01",
+    "pin_url": "",
+    "description": "Magnification is a ratio against a 25 cm reference, not a property of the lens. Dioptres set the working distance and the field, so two magnifiers both sold as 3x can differ by centimetres in where the page comes into focus, and the stronger one shows less of it."
+  },
+  {
+    "title": "Simultaneous Vision: How a Multifocal Contact Lens Splits the Light",
+    "image": "pins-batch/pin-406-simultaneous-vision.jpg",
+    "link": "https://teenyoun.com/articles/simultaneous-vision-how-a-multifocal-contact-lens-splits-the-light.html",
+    "status": "pending",
+    "date": "2026-12-02",
+    "pin_url": "",
+    "description": "Every point of light reaches the retina twice, in focus and out of it, and the brain has to pick one. Zone designs alternate power in rings, aspheric designs bend power across the optic, and in both the pupil size decides how much of each image you actually get."
+  },
+  {
+    "title": "Why Dust Sticks to a Clean Lens: Static Charge and Surface Resistivity",
+    "image": "pins-batch/pin-407-dust-static.jpg",
+    "link": "https://teenyoun.com/articles/why-dust-sticks-to-a-clean-lens-static-charge-and-surface-resistivity.html",
+    "status": "pending",
+    "date": "2026-12-02",
+    "pin_url": "",
+    "description": "Wiping a polymer lens builds a triboelectric charge, and the lens then pulls lint out of the air for the next hour. Dry winter air slows the leakage that would discharge it, so the fix is humidity and an antistatic cloth rather than more wiping."
+  },
+  {
+    "title": "Multifocal IOL Halos: Why the Rings Around Lights Are Built Into the Design",
+    "image": "pins-batch/pin-408-iol-halos.jpg",
+    "link": "https://teenyoun.com/articles/multifocal-iol-halos-why-the-rings-around-lights-are-built-into-the-design.html",
+    "status": "pending",
+    "date": "2026-12-02",
+    "pin_url": "",
+    "description": "A diffractive multifocal sends light into several orders at once, and the unused orders land as concentric rings around a point source. The rings are arithmetic, not a defect, so the halo persists until neuroadaptation filters it, or the design is exchanged."
   }
 ]
