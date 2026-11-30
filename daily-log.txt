@@ -1243,3 +1243,13 @@
 [2026-11-29 08:00:04] SEO check: All internal links OK.
 [2026-11-29 08:00:04] Maintenance complete. 3 new articles published.
 [2026-11-29 08:00:04] ==================================================
+[2026-11-30 08:00:02] ==================================================
+[2026-11-30 08:00:02] Daily maintenance starting...
+[2026-11-30 08:00:02] Found 9 pending article(s) in queue. Publishing up to 3 today.
+[2026-11-30 08:00:02]   Published: binocular-balance-why-your-two-eyes-are-deliberately-given-unequal-plus.html
+[2026-11-30 08:00:02]   Published: the-quarter-dioptre-step-what-0-25-d-actually-hides.html
+[2026-11-30 08:00:02]   Published: why-acetate-frames-shrink-and-cloud-plasticiser-loss-and-dimensional-change.html
+[2026-11-30 08:00:02] Sitemap rebuilt (252 URLs). Homepage refreshed (247 articles).
+[2026-11-30 08:00:02] SEO check: All internal links OK.
+[2026-11-30 08:00:02] Maintenance complete. 3 new articles published.
+[2026-11-30 08:00:02] ==================================================
