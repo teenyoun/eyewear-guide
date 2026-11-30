@@ -2208,5 +2208,86 @@
     "date": "2026-12-02",
     "pin_url": "",
     "description": "A diffractive multifocal sends light into several orders at once, and the unused orders land as concentric rings around a point source. The rings are arithmetic, not a defect, so the halo persists until neuroadaptation filters it, or the design is exchanged."
+  },
+  {
+    "title": "What 0.25 D of Sphere Actually Changes",
+    "image": "pins-batch/pin-409-quarter-dioptre.jpg",
+    "link": "https://teenyoun.com/articles/the-quarter-dioptre-step-what-0-25-d-actually-hides.html",
+    "status": "pending",
+    "date": "2026-12-03",
+    "pin_url": "",
+    "description": "A quarter dioptre is not a fixed amount of blur. At a 40 cm reading distance it moves the focal point from 0.40 m to 0.364 m, about 36 mm closer, roughly nine per cent of the working distance. At 6 m the same step is almost invisible on a chart."
+  },
+  {
+    "title": "Why Your Two Eyes Are Given Unequal Plus",
+    "image": "pins-batch/pin-410-binocular-balance.jpg",
+    "link": "https://teenyoun.com/articles/binocular-balance-why-your-two-eyes-are-deliberately-given-unequal-plus.html",
+    "status": "pending",
+    "date": "2026-12-03",
+    "pin_url": "",
+    "description": "Both eyes are driven by one focusing command, which is why a prescription is balanced rather than maximised. Neither lens is allowed to be the optically ideal one on its own, because the pair has to work as a single instrument at distance and at near."
+  },
+  {
+    "title": "Why Acetate Frames Shrink and Go Cloudy",
+    "image": "pins-batch/pin-411-acetate-shrink.jpg",
+    "link": "https://teenyoun.com/articles/why-acetate-frames-shrink-and-cloud-plasticiser-loss-and-dimensional-change.html",
+    "status": "pending",
+    "date": "2026-12-03",
+    "pin_url": "",
+    "description": "An acetate frame is a plasticised solid, not a finished object. The sheet carries roughly 15 to 35 per cent plasticiser by weight, and it keeps migrating out over the years, which is why a frame that was never dropped can still tighten and haze."
+  },
+  {
+    "title": "Same Darkness, Different Legality",
+    "image": "pins-batch/pin-412-q-factor.jpg",
+    "link": "https://teenyoun.com/articles/the-q-factor-why-two-equally-dark-sunglasses-are-not-equally-legal-to-drive-in.html",
+    "status": "pending",
+    "date": "2026-12-04",
+    "pin_url": "",
+    "description": "Two lenses can look equally dark and land in the same filter category and still differ on road use. ISO 12312-1 caps how far a lens may attenuate the narrow bands a traffic signal emits, and that number is invisible on the shop counter."
+  },
+  {
+    "title": "A Reading Add Is a Subtraction Problem",
+    "image": "pins-batch/pin-413-reading-add.jpg",
+    "link": "https://teenyoun.com/articles/how-a-reading-add-is-actually-calculated-distance-amplitude-and-the-half-reserve-rule.html",
+    "status": "pending",
+    "date": "2026-12-04",
+    "pin_url": "",
+    "description": "The add is not an age bracket. It is what remains after subtracting the dioptric demand of your working distance from the focusing power you still have, with a reserve kept in hand. Two people with the same distance prescription can leave with +1.00 and +2.00."
+  },
+  {
+    "title": "Why a Child Passes Screening and Still Needs Glasses",
+    "image": "pins-batch/pin-414-vision-screening.jpg",
+    "link": "https://teenyoun.com/articles/vision-screening-is-not-an-eye-exam-what-photoscreening-catches-and-what-it-misses.html",
+    "status": "pending",
+    "date": "2026-12-04",
+    "pin_url": "",
+    "description": "Optotype screening measures visual acuity, not refractive state. A five-year-old can read the chart, collect the sticker and still be carrying four and a half dioptres of hyperopia, because a young eye accommodates its way straight through the test."
+  },
+  {
+    "title": "Your Eye Adapts to the Tint and Stops Warning You",
+    "image": "pins-batch/pin-415-chromatic-adaptation.jpg",
+    "link": "https://teenyoun.com/articles/chromatic-adaptation-and-tinted-lenses-why-colour-critical-work-needs-a-clear-pair.html",
+    "status": "pending",
+    "date": "2026-12-05",
+    "pin_url": "",
+    "description": "Put an amber filter between the eye and the only colour reference it has and the eye quietly re-balances: strongly enough to hide the tint from the wearer, incompletely enough to matter when colour is the deliverable. Colour-critical work wants a clear pair."
+  },
+  {
+    "title": "One Millimetre of Eye Length Is 2.5 Dioptres",
+    "image": "pins-batch/pin-416-iol-biometry.jpg",
+    "link": "https://teenyoun.com/articles/iol-biometry-why-axial-length-is-measured-to-a-fraction-of-a-millimetre.html",
+    "status": "pending",
+    "date": "2026-12-05",
+    "pin_url": "",
+    "description": "Implant power is not measured, it is calculated from geometry: axial length, front-surface curvature and where the new lens will sit. A millimetre of axial length is worth about 2.5 dioptres of implant power, so biometry is done to a fraction of a millimetre."
+  },
+  {
+    "title": "Pattern Glare Is About Spacing, Not Brightness",
+    "image": "pins-batch/pin-417-pattern-glare.jpg",
+    "link": "https://teenyoun.com/articles/pattern-glare-why-stripes-feel-uncomfortable-and-what-a-tint-can-change.html",
+    "status": "pending",
+    "date": "2026-12-05",
+    "pin_url": "",
+    "description": "Stripes, escalator treads and venetian blinds can be uncomfortable at ordinary brightness. Pattern glare is a spatial phenomenon: the visual cortex responds to cycles of light and dark per degree of visual angle, which is why a tint changes the comfort and not the light."
   }
 ]
