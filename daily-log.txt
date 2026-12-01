@@ -1253,3 +1253,13 @@
 [2026-11-30 08:00:02] SEO check: All internal links OK.
 [2026-11-30 08:00:02] Maintenance complete. 3 new articles published.
 [2026-11-30 08:00:02] ==================================================
+[2026-12-01 08:00:04] ==================================================
+[2026-12-01 08:00:04] Daily maintenance starting...
+[2026-12-01 08:00:04] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-01 08:00:04]   Published: blue-light-filter-curves-what-a-cut-on-wavelength-actually-tells-you.html
+[2026-12-01 08:00:04]   Published: low-bridge-fit-why-standard-nose-pads-sit-too-low-and-what-it-costs-optically.html
+[2026-12-01 08:00:04]   Published: glasses-inside-a-vr-headset-eye-relief-vertex-distance-and-what-actually-gets-compressed.html
+[2026-12-01 08:00:04] Sitemap rebuilt (255 URLs). Homepage refreshed (250 articles).
+[2026-12-01 08:00:04] SEO check: All internal links OK.
+[2026-12-01 08:00:04] Maintenance complete. 3 new articles published.
+[2026-12-01 08:00:04] ==================================================
