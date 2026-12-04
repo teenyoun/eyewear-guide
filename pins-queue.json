@@ -2289,5 +2289,59 @@
     "date": "2026-12-05",
     "pin_url": "",
     "description": "Stripes, escalator treads and venetian blinds can be uncomfortable at ordinary brightness. Pattern glare is a spatial phenomenon: the visual cortex responds to cycles of light and dark per degree of visual angle, which is why a tint changes the comfort and not the light."
+  },
+  {
+    "title": "Loupes Are Sized by Working Distance, Not Power",
+    "image": "pins-batch/pin-418-surgical-loupes.jpg",
+    "link": "https://teenyoun.com/articles/surgical-loupes-why-working-distance-and-declination-angle-decide-more-than-magnification.html",
+    "status": "pending",
+    "date": "2026-12-06",
+    "pin_url": "",
+    "description": "A 3.5x loupe bought for the wrong working distance is worse than a 2.5x bought for the right one. Declination angle decides whether the optical axis lands where the eyes converge, which is why the same magnification feels usable in one posture and unusable in another."
+  },
+  {
+    "title": "Two Devices, Fifteen Millimetres Behind the Ear",
+    "image": "pins-batch/pin-419-hearing-aids.jpg",
+    "link": "https://teenyoun.com/articles/glasses-and-hearing-aids-when-two-devices-compete-for-the-same-fifteen-millimetres.html",
+    "status": "pending",
+    "date": "2026-12-06",
+    "pin_url": "",
+    "description": "A behind-the-ear hearing aid and a spectacle temple want the same strip of skin above the auricle. Whichever is fitted second usually sits a few millimetres higher than designed, and a temple that rides up loses the grip that stops the frame sliding forward."
+  },
+  {
+    "title": "Cold Breaks Frames Because Plastic Moves",
+    "image": "pins-batch/pin-420-below-freezing.jpg",
+    "link": "https://teenyoun.com/articles/below-freezing-why-frames-crack-lenses-pop-out-and-coatings-fail-in-cold-weather.html",
+    "status": "pending",
+    "date": "2026-12-06",
+    "pin_url": "",
+    "description": "Frame plastics expand roughly ten times as much per degree as the metal hardware inside them. Drop from 20 C to minus 5 C and the groove tightens around a lens that barely shrinks: first a white stress line along the bevel, then a chip, then a crack running inward."
+  },
+  {
+    "title": "Why Each Lens Power Has Only Two Good Front Curves",
+    "image": "pins-batch/pin-421-tscherning.jpg",
+    "link": "https://teenyoun.com/articles/tscherning-s-ellipse-why-each-lens-power-has-only-two-good-front-curves.html",
+    "status": "pending",
+    "date": "2026-12-07",
+    "pin_url": "",
+    "description": "For any back vertex power the Tscherning ellipse leaves only two front curves that keep oblique astigmatism near zero: one flatter base curve and one much steeper. Everything between them trades astigmatism away for nothing, which is why base curve choice is not cosmetic."
+  },
+  {
+    "title": "Testing a Polarized Lens Takes One Second",
+    "image": "pins-batch/pin-422-polarized-test.jpg",
+    "link": "https://teenyoun.com/articles/polarized-or-not-how-to-test-the-claim-and-why-the-axis-decides-everything.html",
+    "status": "pending",
+    "date": "2026-12-07",
+    "pin_url": "",
+    "description": "Cross two polarizing filters at 90 degrees and the overlap goes black. A lens that does not extinguish is not polarized; a lens whose axis is 45 degrees off still darkens glare, but at the wrong orientation to block the horizontal reflections coming off water and wet road."
+  },
+  {
+    "title": "Pilots Choose Aviators for Colour, Not Darkness",
+    "image": "pins-batch/pin-423-pilot-colour.jpg",
+    "link": "https://teenyoun.com/articles/pilot-sunglasses-why-colour-signals-not-darkness-decide-the-pair.html",
+    "status": "pending",
+    "date": "2026-12-07",
+    "pin_url": "",
+    "description": "Signal recognition is a chromatic problem, not a brightness one. Standards cap how far a lens may attenuate the narrow bands a signal lamp emits, so a grey lens at 85 percent absorption can fail where an amber lens passes. Darkness is not the specification that matters."
   }
 ]
