@@ -2343,5 +2343,32 @@
     "date": "2026-12-07",
     "pin_url": "",
     "description": "Signal recognition is a chromatic problem, not a brightness one. Standards cap how far a lens may attenuate the narrow bands a signal lamp emits, so a grey lens at 85 percent absorption can fail where an amber lens passes. Darkness is not the specification that matters."
+  },
+  {
+    "title": "Green Marks: Your Frame Alloy Is Corroding, Not Staining",
+    "image": "pins-batch/pin-424-verdigris.jpg",
+    "link": "https://teenyoun.com/articles/green-marks-on-your-skin-what-verdigris-says-about-your-frame-alloy.html",
+    "status": "pending",
+    "date": "2026-12-08",
+    "pin_url": "",
+    "description": "Green crust on a nose-pad arm is not dirt and not a skin problem, it is copper salt. A cupronickel or nickel-silver alloy meeting sweat chloride and oxygen builds basic copper carbonate at the soldered joint, where plating is thinnest. Clean it, seal it, or the pitting keeps going."
+  },
+  {
+    "title": "High-Index Lenses Look Like Mirrors Because They Are",
+    "image": "pins-batch/pin-425-high-index-mirror.jpg",
+    "link": "https://teenyoun.com/articles/why-high-index-lenses-look-like-mirrors-the-fresnel-reflection-you-pay-for-twice.html",
+    "status": "pending",
+    "date": "2026-12-08",
+    "pin_url": "",
+    "description": "At n=1.67 the two surfaces together reflect roughly 12 percent of light at normal incidence, against about 8 percent at n=1.50, and the figure climbs steeply as the angle tilts. What you see on a high-index lens is the front surface itself, not the tint."
+  },
+  {
+    "title": "The Coating on the Back of a Sunglass Lens Matters More",
+    "image": "pins-batch/pin-426-back-coating.jpg",
+    "link": "https://teenyoun.com/articles/the-coating-on-the-back-of-a-sunglass-lens-matters-more-than-the-front.html",
+    "status": "pending",
+    "date": "2026-12-08",
+    "pin_url": "",
+    "description": "A lens has two surfaces and the sun reaches both. Light that passes the front surface, strikes the back surface from inside and bounces straight back into the eye carries the same UV and the same glare. Back-surface anti-reflective coating is what breaks that return path."
   }
 ]
