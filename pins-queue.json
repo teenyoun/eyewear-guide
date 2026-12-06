@@ -2370,5 +2370,32 @@
     "date": "2026-12-08",
     "pin_url": "",
     "description": "A lens has two surfaces and the sun reaches both. Light that passes the front surface, strikes the back surface from inside and bounces straight back into the eye carries the same UV and the same glare. Back-surface anti-reflective coating is what breaks that return path."
+  },
+  {
+    "title": "Old Lenses in a New Frame: What Does Not Transfer",
+    "image": "pins-batch/pin-427-reglaze.jpg",
+    "link": "https://teenyoun.com/articles/can-you-put-old-lenses-in-a-new-frame-the-re-glaze-problem.html",
+    "status": "pending",
+    "date": "2026-12-09",
+    "pin_url": "",
+    "description": "A lens is cut for one frame shape, one pupillary distance and one fitting height. Drop it into a different front and the optical centre lands somewhere else, the bevel angle no longer matches the eyewire, and any prism ground at the edge travels with it. Re-glazing is a measurement problem before it is a mechanical one."
+  },
+  {
+    "title": "Plating Fails From Underneath, Not on Top",
+    "image": "pins-batch/pin-428-plating-pitting.jpg",
+    "link": "https://teenyoun.com/articles/pitting-plating-and-sweat-why-metal-frames-corrode-from-the-inside.html",
+    "status": "pending",
+    "date": "2026-12-09",
+    "pin_url": "",
+    "description": "Sweat is a chloride solution. Once it reaches base metal through a scratch or a porous layer, the pit spreads sideways under the plating until a flake lifts off. That is why a temple can look intact from one angle and be hollow at the hinge from another."
+  },
+  {
+    "title": "The Prescription Is Yours Before You Pay",
+    "image": "pins-batch/pin-429-ftc-rule.jpg",
+    "link": "https://teenyoun.com/articles/the-ftc-eyeglass-rule-what-you-are-entitled-to-at-the-counter.html",
+    "status": "pending",
+    "date": "2026-12-09",
+    "pin_url": "",
+    "description": "Under 16 CFR Part 456 the prescriber owes you one full copy immediately after the exam, before any offer to sell, whether or not you ask. It cannot be conditioned on buying glasses and no fee may be attached to releasing it. A charge is allowed only for verifying lenses the practice did not dispense."
   }
 ]
