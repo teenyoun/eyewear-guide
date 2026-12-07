@@ -1313,3 +1313,13 @@
 [2026-12-06 08:00:03] SEO check: All internal links OK.
 [2026-12-06 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-06 08:00:03] ==================================================
+[2026-12-07 08:00:02] ==================================================
+[2026-12-07 08:00:02] Daily maintenance starting...
+[2026-12-07 08:00:02] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-07 08:00:02]   Published: 52-18-145-what-the-numbers-inside-your-frame-actually-specify.html
+[2026-12-07 08:00:02]   Published: why-polarized-sunglasses-turn-your-phone-dashboard-and-atm-screen-black.html
+[2026-12-07 08:00:02]   Published: why-your-prescription-only-comes-in-0-25-steps-and-what-the-tolerance-allows.html
+[2026-12-07 08:00:02] Sitemap rebuilt (273 URLs). Homepage refreshed (268 articles).
+[2026-12-07 08:00:02] SEO check: All internal links OK.
+[2026-12-07 08:00:02] Maintenance complete. 3 new articles published.
+[2026-12-07 08:00:02] ==================================================
