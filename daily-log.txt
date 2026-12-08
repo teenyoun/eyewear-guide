@@ -1323,3 +1323,13 @@
 [2026-12-07 08:00:02] SEO check: All internal links OK.
 [2026-12-07 08:00:02] Maintenance complete. 3 new articles published.
 [2026-12-07 08:00:02] ==================================================
+[2026-12-08 08:00:02] ==================================================
+[2026-12-08 08:00:02] Daily maintenance starting...
+[2026-12-08 08:00:02] Found 9 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-08 08:00:02]   Published: light-coming-through-the-rim-of-your-lenses-total-internal-reflection-explained.html
+[2026-12-08 08:00:02]   Published: car-glass-is-not-sun-protection-why-side-windows-block-far-less-uva-than-windshields.html
+[2026-12-08 08:00:02]   Published: daily-two-weekly-monthly-what-contact-lens-replacement-frequency-actually-changes.html
+[2026-12-08 08:00:02] Sitemap rebuilt (276 URLs). Homepage refreshed (271 articles).
+[2026-12-08 08:00:02] SEO check: All internal links OK.
+[2026-12-08 08:00:02] Maintenance complete. 3 new articles published.
+[2026-12-08 08:00:02] ==================================================
