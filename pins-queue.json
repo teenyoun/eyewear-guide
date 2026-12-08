@@ -2424,5 +2424,32 @@
     "date": "2026-12-10",
     "pin_url": "",
     "description": "A standard pad bridge assumes a nose it can rest on. On a low bridge the pads slide down, the optical centre ends up below the pupil, and you buy unwanted prism plus a shorter usable zone. The fix is frame geometry, not tighter temples."
+  },
+  {
+    "title": "Modulus and Water Content: The Two Numbers That Decide How a Lens Feels",
+    "image": "pins-batch/pin-433-soft-lens-modulus.jpg",
+    "link": "https://teenyoun.com/articles/modulus-and-water-content-the-two-numbers-that-decide-how-a-soft-lens-feels.html",
+    "status": "pending",
+    "date": "2026-12-11",
+    "pin_url": "",
+    "description": "Water content sets oxygen flow and how much the lens dries out; modulus sets how stiffly it pushes back on the cornea. High water and low modulus feel soft on insertion, but a high-water lens dehydrates faster and a low-modulus lens folds and drapes, which is not the same as comfortable."
+  },
+  {
+    "title": "Car Glass Is Not Sun Protection: Side Windows Block Far Less UVA",
+    "image": "pins-batch/pin-434-car-glass-uva.jpg",
+    "link": "https://teenyoun.com/articles/car-glass-is-not-sun-protection-why-side-windows-block-far-less-uva-than-windshields.html",
+    "status": "pending",
+    "date": "2026-12-11",
+    "pin_url": "",
+    "description": "A windshield is laminated and includes a UV-absorbing interlayer, so it stops most UV below 400 nm. Side and rear windows are usually tempered glass with no such layer, and they pass a large share of UVA. That asymmetry is why the left side of a driver's face ages differently."
+  },
+  {
+    "title": "Light Coming Through the Rim of Your Lens: Total Internal Reflection",
+    "image": "pins-batch/pin-435-lens-rim-tir.jpg",
+    "link": "https://teenyoun.com/articles/light-coming-through-the-rim-of-your-lenses-total-internal-reflection-explained.html",
+    "status": "pending",
+    "date": "2026-12-11",
+    "pin_url": "",
+    "description": "The bright ring you see at the edge of a lens is light that entered the front surface, hit the polished edge at a steep angle and reflected back inside instead of leaving. It is the same total internal reflection that makes fibre optics work, and edge polish, thickness and surround shape decide how visible it gets."
   }
 ]
