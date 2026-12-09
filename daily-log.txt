@@ -1333,3 +1333,13 @@
 [2026-12-08 08:00:02] SEO check: All internal links OK.
 [2026-12-08 08:00:02] Maintenance complete. 3 new articles published.
 [2026-12-08 08:00:02] ==================================================
+[2026-12-09 08:00:02] ==================================================
+[2026-12-09 08:00:02] Daily maintenance starting...
+[2026-12-09 08:00:02] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-09 08:00:02]   Published: why-two-eye-exams-give-different-numbers-test-retest-variability-in-refraction.html
+[2026-12-09 08:00:02]   Published: osha-1910-133-what-an-employer-owes-you-before-handing-out-safety-glasses.html
+[2026-12-09 08:00:02]   Published: the-slit-lamp-what-that-bright-slit-of-light-is-actually-showing.html
+[2026-12-09 08:00:02] Sitemap rebuilt (279 URLs). Homepage refreshed (274 articles).
+[2026-12-09 08:00:02] SEO check: All internal links OK.
+[2026-12-09 08:00:02] Maintenance complete. 3 new articles published.
+[2026-12-09 08:00:02] ==================================================
