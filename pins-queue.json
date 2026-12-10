@@ -2478,5 +2478,59 @@
     "date": "2026-12-12",
     "pin_url": "",
     "description": "Two refractions a week apart can differ by a quarter dioptre and both be right. Accommodation drifts, the tear film changes the optical surface, the endpoint judgement is subjective, and the 0.25 D step is coarser than the repeatability of the measurement itself. Knowing the variability stops you chasing a number."
+  },
+  {
+    "title": "52□18-145: Only Two of the Three Numbers Shape Your Lens",
+    "image": "pins-batch/pin-439-temple-markings.jpg",
+    "link": "https://teenyoun.com/articles/what-52-18-145-actually-measures-on-a-pair-of-glasses.html",
+    "status": "pending",
+    "date": "2026-12-13",
+    "pin_url": "",
+    "description": "Three numbers are stamped inside the temple, and only the first two set the geometry the laboratory works to. The small square between them marks the boxing convention: 52 is the widest point of a rectangle drawn around the lens, not a circle's diameter, so it cannot be compared across different shapes."
+  },
+  {
+    "title": "Your Eye Focuses Half a Dioptre Short, On Purpose",
+    "image": "pins-batch/pin-440-accommodative-lag.jpg",
+    "link": "https://teenyoun.com/articles/accommodative-lag-why-your-eye-always-lands-slightly-short-of-focus.html",
+    "status": "pending",
+    "date": "2026-12-13",
+    "pin_url": "",
+    "description": "A book at 40 cm asks for 2.50 D and a healthy adult eye answers with about 2.00 D. That half-dioptre shortfall is the steady-state error of a control loop, not a fault: depth of focus makes under-focusing cheaper than perfect focus, and it holds through the twenties and thirties."
+  },
+  {
+    "title": "A Blue Light Lens Is a Curve, Not a Percentage",
+    "image": "pins-batch/pin-441-blue-filter-curve.jpg",
+    "link": "https://teenyoun.com/articles/blue-light-filter-curves-what-a-cut-on-wavelength-actually-tells-you.html",
+    "status": "pending",
+    "date": "2026-12-13",
+    "pin_url": "",
+    "description": "Every blue light lens is a transmittance curve, not a number. One may cut a narrow band near 410 nm and leave a screen looking normal; another slopes from 430 to 500 nm and turns white into cream. Absorbing dyes deepen with thickness, reflecting stacks throw the band back at the world."
+  },
+  {
+    "title": "11 mm and 19 mm Corridors, the Same 2.00 D Add",
+    "image": "pins-batch/pin-442-corridor-length.jpg",
+    "link": "https://teenyoun.com/articles/progressive-corridor-length-why-11-mm-and-19-mm-lenses-feel-so-different.html",
+    "status": "pending",
+    "date": "2026-12-14",
+    "pin_url": "",
+    "description": "The full addition has to be spent somewhere. Spread 2.00 D over a long corridor and power climbs about a tenth of a dioptre per millimetre; squeeze it into a corridor a third shorter and the gradient steepens. Same prescription, two lenses that behave nothing alike."
+  },
+  {
+    "title": "The Reading Zone Is Not Centred Under Your Pupil",
+    "image": "pins-batch/pin-443-segment-inset.jpg",
+    "link": "https://teenyoun.com/articles/segment-inset-why-the-reading-zone-sits-closer-together-than-your-pupils.html",
+    "status": "pending",
+    "date": "2026-12-14",
+    "pin_url": "",
+    "description": "Look closely and the near zone sits a millimetre or two in toward the nose. Converging on a book at 40 cm brings the lines of sight closer together at the lens plane than the pupil distance, and similar triangles give the offset. Inset follows from geometry, not from a table."
+  },
+  {
+    "title": "What the CE Mark on Sunglasses Actually Certifies",
+    "image": "pins-batch/pin-444-ce-marking.jpg",
+    "link": "https://teenyoun.com/articles/sunglasses-and-ce-marking-what-the-ppe-regulation-actually-certifies.html",
+    "status": "pending",
+    "date": "2026-12-14",
+    "pin_url": "",
+    "description": "A tinted lens sold for general use is an eye protector against solar radiation, so it falls under Regulation (EU) 2016/425 rather than a consumer-goods directive. The CE mark is the manufacturer's declaration against that regulation's essential requirements, and filter category decides whether you may drive in it."
   }
 ]
