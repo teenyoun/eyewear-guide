@@ -2532,5 +2532,32 @@
     "date": "2026-12-14",
     "pin_url": "",
     "description": "A tinted lens sold for general use is an eye protector against solar radiation, so it falls under Regulation (EU) 2016/425 rather than a consumer-goods directive. The CE mark is the manufacturer's declaration against that regulation's essential requirements, and filter category decides whether you may drive in it."
+  },
+  {
+    "title": "Ninety Degrees Between Two Filters, and the Screen Goes Black",
+    "image": "pins-batch/pin-445-polarization-crossed.jpg",
+    "link": "https://teenyoun.com/articles/why-polarized-sunglasses-turn-your-phone-dashboard-and-atm-screen-black.html",
+    "status": "pending",
+    "date": "2026-12-15",
+    "pin_url": "",
+    "description": "A polarizing filter ignores brightness and passes only the component aligned with its transmission axis, while a liquid-crystal display emits light with an axis of its own. Turn the lens toward ninety degrees to that axis and almost nothing survives, which is why a phone, a dashboard or an ATM can read as black."
+  },
+  {
+    "title": "The AC/A Ratio Is the Number Your Prescription Never Prints",
+    "image": "pins-batch/pin-446-ac-a-ratio.jpg",
+    "link": "https://teenyoun.com/articles/the-ac-a-ratio-why-reading-comfort-depends-on-a-number-nobody-prints.html",
+    "status": "pending",
+    "date": "2026-12-15",
+    "pin_url": "",
+    "description": "Accommodating by one dioptre drives a predictable amount of convergence, and clinicians express that link as prism dioptres per dioptre with a reference band near four to six. A ratio well outside it shows up as symptoms at near rather than a measurable loss of distance acuity, so it can go unnoticed for years."
+  },
+  {
+    "title": "A Semi-Rimless Lens Is a Load Path, Not a Panel",
+    "image": "pins-batch/pin-447-semi-rimless-groove.jpg",
+    "link": "https://teenyoun.com/articles/semi-rimless-frames-why-the-nylon-cord-and-the-groove-decide-whether-the-lens-chips.html",
+    "status": "pending",
+    "date": "2026-12-15",
+    "pin_url": "",
+    "description": "In a full-rim frame the lens sits in a channel and the frame carries the bending loads. Groove the edge, run a nylon cord through it and the lens joins the load path instead, with every point of that groove acting as a notch in a stressed part."
   }
 ]
