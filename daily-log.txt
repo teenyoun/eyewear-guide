@@ -1373,3 +1373,13 @@
 [2026-12-12 08:00:03] SEO check: All internal links OK.
 [2026-12-12 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-12 08:00:03] ==================================================
+[2026-12-13 08:00:03] ==================================================
+[2026-12-13 08:00:03] Daily maintenance starting...
+[2026-12-13 08:00:03] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-13 08:00:03]   Published: tr-90-nylon-and-ultem-what-flexible-frame-materials-actually-are.html
+[2026-12-13 08:00:03]   Published: the-pulfrich-effect-why-one-dimmer-eye-makes-the-world-move-in-ellipses.html
+[2026-12-13 08:00:03]   Published: lighting-for-close-work-what-500-lux-actually-buys-you.html
+[2026-12-13 08:00:03] Sitemap rebuilt (291 URLs). Homepage refreshed (286 articles).
+[2026-12-13 08:00:03] SEO check: All internal links OK.
+[2026-12-13 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-13 08:00:03] ==================================================
