@@ -316,11 +316,31 @@ def get_internal_links(category, current_title):
 
 def rebuild_sitemap(articles):
     """Regenerate sitemap.xml with all articles."""
-    urls = [f'<url><loc>{SITE_URL}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>']
+
+    # lastmod: Google treats a missing value as 'unknown' and defers recrawl.
+    # Queue published_date is the stable content date; file mtime is the fallback.
+    try:
+        _pd = {a.get("filename"): (a.get("published_date") or "")
+               for a in json.loads(QUEUE_FILE.read_text(encoding="utf-8"))}
+    except Exception:
+        _pd = {}
+    today = datetime.now().strftime("%Y-%m-%d")
+
+    def _mdate(path):
+        try:
+            return datetime.fromtimestamp(path.stat().st_mtime).strftime("%Y-%m-%d")
+        except Exception:
+            return today
+
+    def _art_lastmod(filename):
+        return _pd.get(filename) or _mdate(ARTICLES_DIR / filename)
+    urls = [f'<url><loc>{SITE_URL}/</loc><lastmod>{today}</lastmod>'
+            f'<changefreq>weekly</changefreq><priority>1.0</priority></url>']
     for art in articles:
         priority = "0.9" if "best" in art["filename"].lower() else "0.7"
         urls.append(
             f'<url><loc>{SITE_URL}/articles/{art["filename"]}</loc>'
+            f'<lastmod>{_art_lastmod(art["filename"])}</lastmod>'
             f'<changefreq>monthly</changefreq><priority>{priority}</priority></url>'
         )
     # include category pick pages (if generated)
@@ -333,6 +353,7 @@ def rebuild_sitemap(articles):
             continue
         urls.append(
             f'<url><loc>{SITE_URL}/{pf.name}</loc>'
+            f'<lastmod>{_mdate(pf)}</lastmod>'
             f'<changefreq>weekly</changefreq><priority>0.8</priority></url>'
         )
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
