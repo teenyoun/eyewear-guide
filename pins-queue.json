@@ -2640,5 +2640,59 @@
     "date": "2026-12-18",
     "pin_url": "",
     "description": "A clean cover test measures motor fusion; fixation disparity is the small residual slip that survives under binocular viewing and can hide inside a normal result. It explains near strain with an unremarkable phoria finding, and it is read with a disparometer or a polarised target rather than by acuity alone."
+  },
+  {
+    "title": "Titanium Frames: What Pure Titanium, Beta-Titanium and Alloy Actually Promise",
+    "image": "pins-batch/pin-457-titanium-grades.jpg",
+    "link": "https://teenyoun.com/articles/titanium-frames-what-pure-titanium-beta-titanium-and-titanium-alloy-actually-promise.html",
+    "status": "pending",
+    "date": "2026-12-19",
+    "pin_url": "",
+    "description": "Titanium is a family name, not a specification. Pure titanium, beta-titanium and alloy grades differ in density, stiffness, welding behaviour and nickel content, and a titanium front on stainless temples with a plated hinge is a routine assembly, so the word on the temple covers only part of what you are wearing."
+  },
+  {
+    "title": "TR-90, Nylon and Ultem: What Flexible Frame Materials Actually Are",
+    "image": "pins-batch/pin-458-tr90-pa12.jpg",
+    "link": "https://teenyoun.com/articles/tr-90-nylon-and-ultem-what-flexible-frame-materials-actually-are.html",
+    "status": "pending",
+    "date": "2026-12-19",
+    "pin_url": "",
+    "description": "TR-90 is a trade designation for a thermoplastic polyamide in the PA12 family, not a grade of titanium and not a metal: plastic titanium describes how it feels, not what it is. Lightness, toughness and springiness are three separate properties that do not arrive together, and amorphous versus semi-crystalline polymers fail in different ways."
+  },
+  {
+    "title": "The Frame Tracer: Why Your Lab Needs the Shape, Not the Numbers",
+    "image": "pins-batch/pin-459-frame-tracer.jpg",
+    "link": "https://teenyoun.com/articles/the-frame-tracer-why-your-lab-needs-the-shape-not-the-numbers.html",
+    "status": "pending",
+    "date": "2026-12-19",
+    "pin_url": "",
+    "description": "The four numbers inside a temple describe a rectangle drawn around the lens opening, not the closed curve a lens has to seat into. A tracer measures the rim itself, including perimeter, curvature and the three-dimensional shape of a wrapped frame, which is why a lens cut from the numbers alone can leak, rock or chip at the edge."
+  },
+  {
+    "title": "The Prism Reference Point: the Spot Where Your Prescription Was Written",
+    "image": "pins-batch/pin-460-prism-reference.jpg",
+    "link": "https://teenyoun.com/articles/the-prism-reference-point-the-spot-where-your-prescription-was-actually-written.html",
+    "status": "pending",
+    "date": "2026-12-20",
+    "pin_url": "",
+    "description": "Prism is a displacement, not a shape: light is deviated by a stated amount in a stated direction, and the eye receives that deviation only at the point where the prescription put it. That point is the prism reference point, so moving a lens two millimetres changes the prism the eye actually gets."
+  },
+  {
+    "title": "Water In, Water Out: What ISO 18527-3 Actually Tests on Swim Goggles",
+    "image": "pins-batch/pin-461-swim-goggle-seal.jpg",
+    "link": "https://teenyoun.com/articles/water-in-water-out-what-iso-18527-3-actually-tests-on-a-pair-of-swim-goggles.html",
+    "status": "pending",
+    "date": "2026-12-20",
+    "pin_url": "",
+    "description": "A swim goggle is a pressure vessel with a window in it: the optics only work while the cavity holds air, and once water crosses the gasket the cornea loses most of its refractive power at that interface. The eyecup and headband are the engineering centre, which is why seal and fit decide what you see."
+  },
+  {
+    "title": "Lighting for Close Work: What 500 Lux Actually Buys You",
+    "image": "pins-batch/pin-462-500-lux.jpg",
+    "link": "https://teenyoun.com/articles/lighting-for-close-work-what-500-lux-actually-buys-you.html",
+    "status": "pending",
+    "date": "2026-12-20",
+    "pin_url": "",
+    "description": "EN 12464-1 asks for 500 lux maintained on a reading task, 750 for technical drawing, a glare rating of UGR 19 and uniformity of at least 0.60. Maintained already allows for lamp ageing and dust, so a fixture measuring 500 lux when new will not hold that number two years later."
   }
 ]
