@@ -2694,5 +2694,59 @@
     "date": "2026-12-20",
     "pin_url": "",
     "description": "EN 12464-1 asks for 500 lux maintained on a reading task, 750 for technical drawing, a glare rating of UGR 19 and uniformity of at least 0.60. Maintained already allows for lamp ageing and dust, so a fixture measuring 500 lux when new will not hold that number two years later."
+  },
+  {
+    "title": "Z87 vs Z87+: Two Different Impact Tests Behind One Temple Mark",
+    "image": "pins-batch/pin-463-z87-codes.jpg",
+    "link": "https://teenyoun.com/articles/the-z87-mark-and-the-codes-after-it-what-ansi-z87-1-actually-tests.html",
+    "status": "pending",
+    "date": "2026-12-21",
+    "pin_url": "",
+    "description": "The mark on a safety spectacle temple is a tested claim, not a quality grade. ANSI Z87.1 drops a 25.4 mm steel ball from 1.27 m as the basic impact test, and fires a 6.35 mm ball at 150 ft/s, about 45.7 m/s, as high velocity: roughly one joule, concentrated into a 6 mm contact patch. Plain Z87 covers the drop test only, and the letters after the mark name further tests."
+  },
+  {
+    "title": "Memory Metal Frames: the Bend a Nitinol Temple Actually Survives",
+    "image": "pins-batch/pin-464-nitinol-bend.jpg",
+    "link": "https://teenyoun.com/articles/memory-metal-frames-what-nitinol-superelasticity-actually-survives.html",
+    "status": "pending",
+    "date": "2026-12-21",
+    "pin_url": "",
+    "description": "Superelasticity and shape memory come from the same phase change, and a frame uses only the first. In its austenitic phase a nickel-titanium temple transforms locally into martensite under stress, so it recovers when a wide head pushes it outward instead of taking a permanent set the way nickel-silver does. It still has an elastic limit, so it is not a licence to fold a temple flat."
+  },
+  {
+    "title": "The Cloudy Patch That Will Not Wipe Off: Fungal Etching on Coated Lenses",
+    "image": "pins-batch/pin-465-fungal-etch.jpg",
+    "link": "https://teenyoun.com/articles/fungus-on-your-lens-how-humidity-etches-a-coating-you-cannot-repair.html",
+    "status": "pending",
+    "date": "2026-12-21",
+    "pin_url": "",
+    "description": "An anti-reflective stack is a few hundred nanometres thick, each layer about a quarter-wave, or 90 to 120 nm in a low-index oxide. Above roughly 70 per cent relative humidity and between 10 and 35 degrees Celsius, settled spores germinate, and the organic acids they release dissolve the metal-oxide layers in a branching pattern. Cleaning stops the growth; it cannot put the oxide back."
+  },
+  {
+    "title": "The Pulfrich Effect: Why One Dimmer Eye Makes a Pendulum Orbit",
+    "image": "pins-batch/pin-466-pulfrich-latency.jpg",
+    "link": "https://teenyoun.com/articles/the-pulfrich-effect-why-one-dimmer-eye-makes-the-world-move-in-ellipses.html",
+    "status": "pending",
+    "date": "2026-12-22",
+    "pin_url": "",
+    "description": "A dark filter over one eye does not blur the pendulum, it delays it. The visual system accepts a latency difference of a few milliseconds as if it were a position difference, so a swinging bob appears to travel an ellipse, and a faster target widens it. Unequal illumination or unequal image quality between the two eyes reproduces the illusion with no filter at all."
+  },
+  {
+    "title": "Worth 4-Dot: What Four Lights Say About Fusion, Suppression and Diplopia",
+    "image": "pins-batch/pin-467-worth-4-dot.jpg",
+    "link": "https://teenyoun.com/articles/worth-4-dot-what-four-lights-say-about-suppression-and-double-vision.html",
+    "status": "pending",
+    "date": "2026-12-22",
+    "pin_url": "",
+    "description": "A refraction measures one eye at a time and trusts the brain to combine the results. The Worth test does the opposite: red over the right eye, green over the left, four dots in a diamond. Four lights means fusion, two red or three green means one eye is being suppressed, and five means double vision. It takes under a minute and needs no phoropter."
+  },
+  {
+    "title": "Daily, Two-Weekly, Monthly: What the Replacement Interval Actually Validates",
+    "image": "pins-batch/pin-468-cl-interval.jpg",
+    "link": "https://teenyoun.com/articles/daily-two-weekly-monthly-what-contact-lens-replacement-frequency-actually-changes.html",
+    "status": "pending",
+    "date": "2026-12-22",
+    "pin_url": "",
+    "description": "The interval on the box is a validated lifespan for deposit load, surface wetting and oxygen transmission with the specified care system, not a preference. A soft lens is a hydrated network of 20 to 60 per cent water that takes up protein and lipid from the first hour, and high-water ionic materials attract lysozyme most strongly. The decline runs weeks ahead of any symptom."
   }
 ]
