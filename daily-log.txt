@@ -1433,3 +1433,13 @@
 [2026-12-18 08:00:03] SEO check: All internal links OK.
 [2026-12-18 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-18 08:00:03] ==================================================
+[2026-12-19 08:00:03] ==================================================
+[2026-12-19 08:00:03] Daily maintenance starting...
+[2026-12-19 08:00:03] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-19 08:00:03]   Published: your-hydrophobic-coating-has-a-number-what-a-contact-angle-actually-measures.html
+[2026-12-19 08:00:03]   Published: why-the-edge-of-a-high-index-lens-turns-white-bevel-geometry-and-uncoated-flanks.html
+[2026-12-19 08:00:03]   Published: the-sagitta-formula-why-a-6-00-lens-is-thickest-where-you-never-look.html
+[2026-12-19 08:00:03] Sitemap rebuilt (309 URLs). Homepage refreshed (304 articles).
+[2026-12-19 08:00:03] SEO check: All internal links OK.
+[2026-12-19 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-19 08:00:03] ==================================================
