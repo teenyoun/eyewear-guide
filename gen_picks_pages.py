@@ -183,7 +183,10 @@ def main():
         html = build_page(cat)
         if html:
             fn = f'picks-{slug(cat)}.html'
-            (OUT_DIR / fn).write_text(html, encoding='utf-8')
+            # newline='\n' : repo stores LF; default Windows translation to CRLF
+            # turns every rebuild into a whole-file diff.
+            with open(OUT_DIR / fn, 'w', encoding='utf-8', newline='\n') as fh:
+                fh.write(html)
             written.append(fn)
             print('generated:', fn, '| picks:', sum(1 for p in load_picks() if p.get('category') == cat))
     if not written:
