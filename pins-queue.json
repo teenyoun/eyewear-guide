@@ -2748,5 +2748,32 @@
     "date": "2026-12-22",
     "pin_url": "",
     "description": "The interval on the box is a validated lifespan for deposit load, surface wetting and oxygen transmission with the specified care system, not a preference. A soft lens is a hydrated network of 20 to 60 per cent water that takes up protein and lipid from the first hour, and high-water ionic materials attract lysozyme most strongly. The decline runs weeks ahead of any symptom."
+  },
+  {
+    "title": "The Maddox Rod: Why One Point of Light Becomes a Line",
+    "image": "pins-batch/pin-469-maddox-rod.jpg",
+    "link": "https://teenyoun.com/articles/the-maddox-rod-why-one-point-of-light-becomes-a-line.html",
+    "status": "pending",
+    "date": "2026-12-23",
+    "pin_url": "",
+    "description": "A Maddox rod is a disc of parallel plano-convex cylinders, around +4.00 to +6.00 D and tinted deep red, not a prism. Because the power sits in one meridian only, a point source is smeared into a line at right angles to the cylinders and the two eyes can no longer fuse anything. The line's position against the white dot is the deviation; prism is added until they coincide."
+  },
+  {
+    "title": "The Sagitta Formula: Why a -6.00 Lens Is Thickest Where You Never Look",
+    "image": "pins-batch/pin-470-lens-thickness.jpg",
+    "link": "https://teenyoun.com/articles/the-sagitta-formula-why-a-6-00-lens-is-thickest-where-you-never-look.html",
+    "status": "pending",
+    "date": "2026-12-23",
+    "pin_url": "",
+    "description": "Sag is the depth of the curve across the aperture: s = r − √(r² − (d/2)²), with r = 1000 (n − 1) / |F|. For a minus lens that sag is the thickness added at the edge, so a −6.00 lens is thinnest at the optical centre you actually look through and thickest where the rim sits. Higher index lengthens r and shrinks sag; a wider aperture raises thickness with the square of the diameter."
+  },
+  {
+    "title": "ASTM F1776 vs F2879: What Paintball and Airsoft Eyewear Actually Passes",
+    "image": "pins-batch/pin-471-paintball-astm.jpg",
+    "link": "https://teenyoun.com/articles/paintball-and-airsoft-eyewear-what-astm-f1776-and-astm-f2879-actually-test.html",
+    "status": "pending",
+    "date": "2026-12-23",
+    "pin_url": "",
+    "description": "Same hobby, different energy budget. A 17.3 mm paintball at 91 m/s arrives with roughly 13 joules across a wide face; a 6 mm 0.20 g BB at 122 m/s carries about 1.5 joules. That gap is why two standards exist: ASTM F1776 governs paintball goggle systems, ASTM F2879 governs airsoft eye protection, and each sets its own impact energy, lens retention and ventilation rules."
   }
 ]
