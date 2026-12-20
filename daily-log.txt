@@ -1443,3 +1443,13 @@
 [2026-12-19 08:00:03] SEO check: All internal links OK.
 [2026-12-19 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-19 08:00:03] ==================================================
+[2026-12-20 08:00:03] ==================================================
+[2026-12-20 08:00:03] Daily maintenance starting...
+[2026-12-20 08:00:03] Found 9 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-20 08:00:03]   Published: the-hirschberg-test-what-one-millimetre-of-light-reflex-actually-tells-you.html
+[2026-12-20 08:00:03]   Published: the-maddox-rod-why-one-point-of-light-becomes-a-line.html
+[2026-12-20 08:00:03]   Published: cinema-3d-glasses-are-not-sunglasses-passive-polarisation-explained.html
+[2026-12-20 08:00:03] Sitemap rebuilt (312 URLs). Homepage refreshed (307 articles).
+[2026-12-20 08:00:03] SEO check: All internal links OK.
+[2026-12-20 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-20 08:00:03] ==================================================
