@@ -2775,5 +2775,32 @@
     "date": "2026-12-23",
     "pin_url": "",
     "description": "Same hobby, different energy budget. A 17.3 mm paintball at 91 m/s arrives with roughly 13 joules across a wide face; a 6 mm 0.20 g BB at 122 m/s carries about 1.5 joules. That gap is why two standards exist: ASTM F1776 governs paintball goggle systems, ASTM F2879 governs airsoft eye protection, and each sets its own impact energy, lens retention and ventilation rules."
+  },
+  {
+    "title": "Hirschberg Test: What One Millimetre of Corneal Reflex Really Means",
+    "image": "pins-batch/pin-472-hirschberg.jpg",
+    "link": "https://teenyoun.com/articles/the-hirschberg-test-what-one-millimetre-of-light-reflex-actually-tells-you.html",
+    "status": "pending",
+    "date": "2026-12-24",
+    "pin_url": "",
+    "description": "The bright dot you see on a cornea is the first Purkinje image: light reflected off the anterior surface, a convex mirror with a radius of about 7.8 mm. That reflex is rigidly attached to the globe, so it slides the opposite way to the pupil as the eye turns. One millimetre of decentration is taught as roughly 7 degrees, though a 12 mm globe puts 1 mm nearer 4.8 degrees: an estimate, not a prescription."
+  },
+  {
+    "title": "Cinema 3D Glasses Are Not Sunglasses: Polarisation, Explained",
+    "image": "pins-batch/pin-473-cinema-3d.jpg",
+    "link": "https://teenyoun.com/articles/cinema-3d-glasses-are-not-sunglasses-passive-polarisation-explained.html",
+    "status": "pending",
+    "date": "2026-12-24",
+    "pin_url": "",
+    "description": "A cinema projector throws both eye images onto one screen; the separation happens in the grey lenses in your hand. Lamp light is unpolarised, a linear filter passes one plane of it, and a second filter crossed 90 degrees blocks it. Left lens horizontal, right vertical, and each eye receives only its own frame. Tilt your head far enough and the leak returns as ghost edges."
+  },
+  {
+    "title": "Why the Edge of a High-Index Lens Turns Milky White",
+    "image": "pins-batch/pin-474-hi-edge-white.jpg",
+    "link": "https://teenyoun.com/articles/why-the-edge-of-a-high-index-lens-turns-white-bevel-geometry-and-uncoated-flanks.html",
+    "status": "pending",
+    "date": "2026-12-24",
+    "pin_url": "",
+    "description": "A milky lens edge is not a failed coating. Blanks are coated before edging, so the front bevel, rear bevel and groove are bare substrate. On 1.67 or 1.74 polyurethane that substrate carries a faint amber tint, a rough cut scatters light in every direction, and the bevel then pipes light by total internal reflection. Polishing restores transmission until the lens is re-cut."
   }
 ]
