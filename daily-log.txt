@@ -1463,3 +1463,13 @@
 [2026-12-21 08:00:03] SEO check: All internal links OK.
 [2026-12-21 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-21 08:00:03] ==================================================
+[2026-12-22 08:00:03] ==================================================
+[2026-12-22 08:00:03] Daily maintenance starting...
+[2026-12-22 08:00:03] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-22 08:00:03]   Published: half-eye-reading-glasses-why-the-lens-is-cut-down-not-just-made-smaller.html
+[2026-12-22 08:00:03]   Published: dark-mode-and-your-eyes-why-light-text-on-black-is-not-automatically-easier.html
+[2026-12-22 08:00:03]   Published: can-you-wear-someone-else-s-glasses-what-a-mismatched-prescription-actually-does.html
+[2026-12-22 08:00:03] Sitemap rebuilt (318 URLs). Homepage refreshed (313 articles).
+[2026-12-22 08:00:03] SEO check: All internal links OK.
+[2026-12-22 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-22 08:00:03] ==================================================
