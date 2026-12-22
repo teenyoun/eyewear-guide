@@ -2802,5 +2802,59 @@
     "date": "2026-12-24",
     "pin_url": "",
     "description": "A milky lens edge is not a failed coating. Blanks are coated before edging, so the front bevel, rear bevel and groove are bare substrate. On 1.67 or 1.74 polyurethane that substrate carries a faint amber tint, a rough cut scatters light in every direction, and the bevel then pipes light by total internal reflection. Polishing restores transmission until the lens is re-cut."
+  },
+  {
+    "title": "Half-Eye Reading Glasses: Why the Lens Is Cut Down, Not Just Made Smaller",
+    "image": "pins-batch/pin-475-half-eye.jpg",
+    "link": "https://teenyoun.com/articles/half-eye-reading-glasses-why-the-lens-is-cut-down-not-just-made-smaller.html",
+    "status": "pending",
+    "date": "2026-12-25",
+    "pin_url": "",
+    "description": "Reading is not done through the middle of a lens held in front of a straight-ahead eye. The eyes turn down and the head drops forward, so the line of sight crosses the lens well below its optical centre. By Prentice's rule a +2.50 D lens looked through 10 mm off centre carries 1.0 times 2.50, or 2.5 prism dioptres, at that point. Cutting the lens down moves the optical centre to where the reading gaze actually lands."
+  },
+  {
+    "title": "Dark Mode and Your Eyes: Why Light Text on Black Is Not Automatically Easier",
+    "image": "pins-batch/pin-476-dark-mode.jpg",
+    "link": "https://teenyoun.com/articles/dark-mode-and-your-eyes-why-light-text-on-black-is-not-automatically-easier.html",
+    "status": "pending",
+    "date": "2026-12-25",
+    "pin_url": "",
+    "description": "Pupil size follows the total light reaching the retina, not the brightness of the one character you are reading. In daylight the pupil sits at roughly 2 to 4 mm; in a dim room it opens to roughly 4 to 8 mm. A dark interface lowers retinal illumination, so the pupil drifts wide, halation grows, and every bright letter blooms into the surrounding dark field. Uncorrected astigmatism smears the edges in one direction."
+  },
+  {
+    "title": "The Hess Screen: Why One Number Cannot Describe an Eye Turn",
+    "image": "pins-batch/pin-477-hess-screen.jpg",
+    "link": "https://teenyoun.com/articles/the-hess-screen-why-one-number-cannot-describe-an-eye-turn.html",
+    "status": "pending",
+    "date": "2026-12-25",
+    "pin_url": "",
+    "description": "A red filter over one eye, a green filter over the other, a black board painted with a red grid and a green spot on a cord. One eye sees only the grid, the other only the spot, so the examiner can plot where the deviating eye lands at every direction of gaze. Each eye is tested in turn, producing two charts. The pair shows how both eyes behave when each is given the job of fixating."
+  },
+  {
+    "title": "The Anomaloscope: Why a Colour Match Beats a Plate Test",
+    "image": "pins-batch/pin-478-anomaloscope.jpg",
+    "link": "https://teenyoun.com/articles/the-anomaloscope-why-a-colour-match-beats-a-plate-test.html",
+    "status": "pending",
+    "date": "2026-12-26",
+    "pin_url": "",
+    "description": "A plate test asks you to name a number. The anomaloscope asks you to turn a dial until a split circle matches. One half is a sodium-yellow reference at 589 nm; the other is a mixture of a red primary near 670 nm and a green one near 545 nm. The dial position where the two halves agree reads out how the red and green cones compare, by nulling a difference instead of naming a colour."
+  },
+  {
+    "title": "Stiles-Crawford: Why Light Through the Edge of Your Pupil Works Less Well",
+    "image": "pins-batch/pin-479-stiles-crawford.jpg",
+    "link": "https://teenyoun.com/articles/stiles-crawford-why-light-through-the-edge-of-your-pupil-works-less-well.html",
+    "status": "pending",
+    "date": "2026-12-26",
+    "pin_url": "",
+    "description": "A narrow beam passed across the pupil looks brightest at the centre and dimmer at the margin, a directionality effect described in 1933. Foveal cones are not random sensors: they point, roughly, toward the centre of the pupil, so light arriving at an angle is caught less efficiently. The alignment varies between people and is disturbed by anything that tilts or displaces the photoreceptors."
+  },
+  {
+    "title": "Can You Wear Someone Else's Glasses? What a Mismatched Prescription Does",
+    "image": "pins-batch/pin-480-borrowed-rx.jpg",
+    "link": "https://teenyoun.com/articles/can-you-wear-someone-else-s-glasses-what-a-mismatched-prescription-actually-does.html",
+    "status": "pending",
+    "date": "2026-12-26",
+    "pin_url": "",
+    "description": "Accommodation can add plus power to the eye but cannot subtract it, so a hyperope in -1.00 D lenses has to accommodate 2.00 D while a myope has nothing to recruit. Hofstetter's rule, 15 minus 0.25 times age, leaves about 10 D of reserve at twenty and 2.5 D at fifty. Geometry adds prism by Prentice's rule, and a 2.00 D cylinder set 10 degrees off leaves about 0.70 D uncorrected."
   }
 ]
