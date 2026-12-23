@@ -1473,3 +1473,13 @@
 [2026-12-22 08:00:03] SEO check: All internal links OK.
 [2026-12-22 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-22 08:00:03] ==================================================
+[2026-12-23 08:00:03] ==================================================
+[2026-12-23 08:00:03] Daily maintenance starting...
+[2026-12-23 08:00:03] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-23 08:00:03]   Published: sharpness-is-a-curve-not-a-number-what-an-mtf-chart-actually-measures.html
+[2026-12-23 08:00:03]   Published: pixels-per-degree-why-a-sharper-screen-stops-looking-sharper.html
+[2026-12-23 08:00:03]   Published: why-a-child-s-eye-lets-through-more-uv-than-yours.html
+[2026-12-23 08:00:03] Sitemap rebuilt (321 URLs). Homepage refreshed (316 articles).
+[2026-12-23 08:00:03] SEO check: All internal links OK.
+[2026-12-23 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-23 08:00:03] ==================================================
