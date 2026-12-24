@@ -2856,5 +2856,59 @@
     "date": "2026-12-26",
     "pin_url": "",
     "description": "Accommodation can add plus power to the eye but cannot subtract it, so a hyperope in -1.00 D lenses has to accommodate 2.00 D while a myope has nothing to recruit. Hofstetter's rule, 15 minus 0.25 times age, leaves about 10 D of reserve at twenty and 2.5 D at fifty. Geometry adds prism by Prentice's rule, and a 2.00 D cylinder set 10 degrees off leaves about 0.70 D uncorrected."
+  },
+  {
+    "title": "Welding Helmets: Why the Resting Shade and Switching Time Matter More Than the Dark Shade",
+    "image": "pins-batch/pin-481-welding-helmet.jpg",
+    "link": "https://teenyoun.com/articles/welding-helmets-why-the-resting-shade-and-switching-time-matter-more-than-the-dark-shade.html",
+    "status": "pending",
+    "date": "2026-12-27",
+    "pin_url": "",
+    "description": "The shade number on a helmet describes the filter only while the arc is burning. Between passes the filter rests at shade 3 or 4, and that light state is what you look through while positioning the torch. A well-made filter switches in well under a millisecond, a tenth of a millisecond is the figure makers compete on, because during that delay the eye takes the full brightness of the arc. In a good filter the ultraviolet and infrared blocking sits in fixed absorbing layers, so it stays constant whether the panel is light or dark."
+  },
+  {
+    "title": "Converting a Glasses Prescription to Contact Lenses: Where the Numbers Diverge",
+    "image": "pins-batch/pin-482-rx-to-contact.jpg",
+    "link": "https://teenyoun.com/articles/converting-a-glasses-prescription-to-contact-lenses-where-the-numbers-diverge.html",
+    "status": "pending",
+    "date": "2026-12-27",
+    "pin_url": "",
+    "description": "A spectacle prescription states power at the spectacle plane, about 12 mm in front of the cornea. A contact lens sits at essentially zero distance, so the power has to be converted: F divided by (1 minus d times F), with d at 0.012. A -10.00 D spectacle lens becomes -10.00 divided by 1.12, or -8.93 D, rounded to -9.00, more than a full dioptre weaker. Below about plus or minus 4.00 D the shift is under a quarter dioptre and usually rounds away; above it the gap opens quickly."
+  },
+  {
+    "title": "The Eye Beats the Optics: Vernier Acuity and Why Alignment Matters More Than Sharpness",
+    "image": "pins-batch/pin-483-vernier.jpg",
+    "link": "https://teenyoun.com/articles/the-eye-beats-the-optics-vernier-acuity-and-why-alignment-matters-more-than-sharpness.html",
+    "status": "pending",
+    "date": "2026-12-27",
+    "pin_url": "",
+    "description": "Resolution asks whether two things are separate. Vernier acuity asks whether two things are lined up, and the eye answers it at a few arcseconds, classically around five, roughly one twelfth of an arcminute. That is 2.4 times 10 to the minus 5 radians, about 0.024 mm at one metre. The optics blur both a perfectly aligned pair and a five-arcsecond offset into nearly identical blobs, so the judgement is made downstream, from the fine structure of the retinal image. It is why centration and axis errors that pass a resolution test are still noticed."
+  },
+  {
+    "title": "Why a Child's Eye Lets Through More UV Than Yours",
+    "image": "pins-batch/pin-484-child-uv.jpg",
+    "link": "https://teenyoun.com/articles/why-a-child-s-eye-lets-through-more-uv-than-yours.html",
+    "status": "pending",
+    "date": "2026-12-28",
+    "pin_url": "",
+    "description": "The crystalline lens yellows with age, and its pigment is the eye's second ultraviolet filter. Measured transmission at 320 nm averages around 4.6 per cent at age five and falls below half a per cent later in life, roughly a tenfold difference in what reaches the retina. Children also spend more hours outdoors, in water and on snow, with larger pupils. Same sunglasses, same beach, different job. The lens has to block to 400 nm, and the frame has to stay on the face."
+  },
+  {
+    "title": "Sharpness Is a Curve, Not a Number: What an MTF Chart Actually Measures",
+    "image": "pins-batch/pin-485-mtf.jpg",
+    "link": "https://teenyoun.com/articles/sharpness-is-a-curve-not-a-number-what-an-mtf-chart-actually-measures.html",
+    "status": "pending",
+    "date": "2026-12-28",
+    "pin_url": "",
+    "description": "A lens does not blur everything equally. It blurs fine detail more than coarse, some directions more than others, and the edge of the field more than the centre. The modulation transfer function plots that: contrast out divided by contrast in, from 1.0 for a perfect copy down to 0 for grey, against spatial frequency in cycles per millimetre. Diffraction sets a hard ceiling that moves with pupil size, while spherical aberration, coma and oblique astigmatism push light out of place as you leave the optical centre."
+  },
+  {
+    "title": "Pixels Per Degree: Why a Sharper Screen Stops Looking Sharper",
+    "image": "pins-batch/pin-486-ppd.jpg",
+    "link": "https://teenyoun.com/articles/pixels-per-degree-why-a-sharper-screen-stops-looking-sharper.html",
+    "status": "pending",
+    "date": "2026-12-28",
+    "pin_url": "",
+    "description": "Pixel size only becomes visible through the angle it subtends. 20/20 resolves one arcminute, which as a grating is about 30 cycles per degree, and roughly 60 pixels per degree puts one pixel at the limit. A 326 ppi phone at 30 cm subtends 0.9 arcminutes, about 67 PPD; a 27-inch 4K panel at 60 cm lands near 67 too; a 24-inch 1080p panel at 60 cm gives about 38 PPD, below the limit, which is why its text looks soft. Past 60 PPD, extra pixels buy almost nothing."
   }
 ]
