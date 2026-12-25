@@ -1493,3 +1493,13 @@
 [2026-12-24 08:00:03] SEO check: All internal links OK.
 [2026-12-24 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-24 08:00:03] ==================================================
+[2026-12-25 08:00:03] ==================================================
+[2026-12-25 08:00:03] Daily maintenance starting...
+[2026-12-25 08:00:03] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-25 08:00:03]   Published: interpupillary-distance-why-one-millimetre-of-error-adds-prism.html
+[2026-12-25 08:00:03]   Published: disability-glare-why-an-oncoming-headlight-erases-the-road.html
+[2026-12-25 08:00:03]   Published: orthokeratology-how-a-reverse-geometry-lens-flattens-the-cornea-overnight.html
+[2026-12-25 08:00:03] Sitemap rebuilt (327 URLs). Homepage refreshed (322 articles).
+[2026-12-25 08:00:03] SEO check: All internal links OK.
+[2026-12-25 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-25 08:00:03] ==================================================
