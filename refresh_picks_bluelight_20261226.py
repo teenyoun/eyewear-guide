@@ -57,8 +57,7 @@ NEW = [
             "light blocked at 450 nm, though the bullets and description quote no figure themselves and no "
             "UV400 claim appears anywhere on the page. The Measurements block contradicts itself - lens width "
             "reads 58 mm in the field and bullet but 57 mm in the embedded size string, temple length appears "
-            "as 140 mm, 143 mm and 14.9 cm in three places, and one collapsed detail block lists a different "
-            "ASIN (B0B35G66JM) than the B07BSSX9Z6 the URL and item details identify; weight is 0.917 oz, "
+            "as 140 mm, 143 mm and 14.9 cm in three places; weight is 0.917 oz, "
             "matching the 26 g in the description, and the box adds a microfiber pouch and cleaning cloth "
             "under a one-year warranty and 30-day return policy."),
         'added_date': TODAY,
