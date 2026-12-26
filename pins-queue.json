@@ -2910,5 +2910,59 @@
     "date": "2026-12-28",
     "pin_url": "",
     "description": "Pixel size only becomes visible through the angle it subtends. 20/20 resolves one arcminute, which as a grating is about 30 cycles per degree, and roughly 60 pixels per degree puts one pixel at the limit. A 326 ppi phone at 30 cm subtends 0.9 arcminutes, about 67 PPD; a 27-inch 4K panel at 60 cm lands near 67 too; a 24-inch 1080p panel at 60 cm gives about 38 PPD, below the limit, which is why its text looks soft. Past 60 PPD, extra pixels buy almost nothing."
+  },
+  {
+    "title": "Interpupillary Distance: Why One Millimetre of Error Adds Prism",
+    "image": "pins-batch/pin-487-ipd-prism.jpg",
+    "link": "https://teenyoun.com/articles/interpupillary-distance-why-one-millimetre-of-error-adds-prism.html",
+    "status": "pending",
+    "date": "2026-12-29",
+    "pin_url": "",
+    "description": "Interpupillary distance is the gap between the two pupil centres, usually 54 to 74 mm in adults, and it is measured for the distance you actually look at. At 40 cm the near PD is roughly 3 mm smaller than the distance PD. Prentice's rule turns an error into prism: decentration in centimetres times power in dioptres. On a 6.00 D lens one millimetre is 0.6 prism dioptres; on a 10.00 D lens it is a full dioptre."
+  },
+  {
+    "title": "Disability Glare: Why an Oncoming Headlight Erases the Road",
+    "image": "pins-batch/pin-488-disability-glare.jpg",
+    "link": "https://teenyoun.com/articles/disability-glare-why-an-oncoming-headlight-erases-the-road.html",
+    "status": "pending",
+    "date": "2026-12-29",
+    "pin_url": "",
+    "description": "Glare means two different things. Discomfort glare is the squint; disability glare is a measurable loss of contrast caused by light landing where it does not belong. Straylight scattered by the tear film, cornea and lens adds a veil of luminance over the whole retinal image, described by the parameter s. A young clear eye sits near log s 1.0; early cataract at 1.5 means about four times the veil, which is why an oncoming headlight erases the road."
+  },
+  {
+    "title": "Orthokeratology: How a Reverse-Geometry Lens Flattens the Cornea Overnight",
+    "image": "pins-batch/pin-489-ortho-k.jpg",
+    "link": "https://teenyoun.com/articles/orthokeratology-how-a-reverse-geometry-lens-flattens-the-cornea-overnight.html",
+    "status": "pending",
+    "date": "2026-12-29",
+    "pin_url": "",
+    "description": "Orthokeratology is overnight wear of a rigid lens with a reverse-geometry back surface: a flat central base curve, a steep ring outside it, an alignment zone. What changes is the epithelium. The central epithelium thins by roughly 10 to 20 micrometres and the stroma is essentially unchanged, so the effect reverses within days to weeks when wear stops. It is a maintained change, not a cure, usually capped near 6.00 dioptres of myopia."
+  },
+  {
+    "title": "Ion Exchange: Why a Tougher Glass Lens Is Made in a Salt Bath",
+    "image": "pins-batch/pin-490-ion-exchange.jpg",
+    "link": "https://teenyoun.com/articles/ion-exchange-why-a-tougher-glass-lens-is-made-in-a-salt-bath.html",
+    "status": "pending",
+    "date": "2026-12-30",
+    "pin_url": "",
+    "description": "Glass does not break because it is soft. A real lens fails from surface flaws that concentrate the tensile stress on the outside of a bend, so strengthening means putting the surface in compression. Thermal tempering needs thickness to build a temperature gradient. Ion exchange instead soaks the lens in molten potassium nitrate near 400 degrees Celsius: potassium ions swap with sodium near the surface, and the larger ion packs in and squeezes the skin closed."
+  },
+  {
+    "title": "How a Waveguide Puts a Display Inside Your Glasses Without Blocking the View",
+    "image": "pins-batch/pin-491-waveguide.jpg",
+    "link": "https://teenyoun.com/articles/how-a-waveguide-puts-a-display-inside-your-glasses-without-blocking-the-view.html",
+    "status": "pending",
+    "date": "2026-12-30",
+    "pin_url": "",
+    "description": "Smart glasses need an image to reach the eye while the lens still works as a window. A waveguide does it with total internal reflection: past the critical angle, sine of the critical angle equals one over n, light bounces inside a thin plate instead of leaving. For index 1.50 that angle is about 41.8 degrees; for 1.80 it drops to 33.7, which widens the field but costs weight and dispersion. A grating a few hundred nanometres in period couples light in and out."
+  },
+  {
+    "title": "Polarized Stereo Test Plates: What 40 Seconds of Arc Looks Like on Paper",
+    "image": "pins-batch/pin-492-stereo-plates.jpg",
+    "link": "https://teenyoun.com/articles/polarized-stereo-test-plates-what-40-seconds-of-arc-looks-like-on-paper.html",
+    "status": "pending",
+    "date": "2026-12-30",
+    "pin_url": "",
+    "description": "A stereo test plate prints the left-eye and right-eye views in the same rectangle and separates them with polarising filters at right angles, so each eye gets only its own channel. The random-dot pattern removes every monocular cue: each view is speckle on its own, and depth appears only when the two fields are correlated. Julesz used computer-generated random dots in 1960 to show that disparity alone produces stereopsis."
   }
 ]
