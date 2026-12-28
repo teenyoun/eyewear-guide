@@ -1523,3 +1523,13 @@
 [2026-12-27 08:00:03] SEO check: All internal links OK.
 [2026-12-27 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-27 08:00:03] ==================================================
+[2026-12-28 08:00:02] ==================================================
+[2026-12-28 08:00:02] Daily maintenance starting...
+[2026-12-28 08:00:02] Found 9 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-28 08:00:02]   Published: reading-saccades-why-your-eyes-skip-a-line-and-what-a-slow-return-sweep-costs.html
+[2026-12-28 08:00:02]   Published: axial-length-why-a-8-00-d-prescription-is-really-a-measurement-of-the-eyeball.html
+[2026-12-28 08:00:02]   Published: one-eye-one-lens-what-changes-optically-when-only-one-eye-sees.html
+[2026-12-28 08:00:03] Sitemap rebuilt (336 URLs). Homepage refreshed (331 articles).
+[2026-12-28 08:00:03] SEO check: All internal links OK.
+[2026-12-28 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-28 08:00:03] ==================================================
