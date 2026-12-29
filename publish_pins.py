@@ -226,7 +226,7 @@ def publish_one(ctx, rec, dry_run):
         if desc:
             ed = page.locator('div[contenteditable="true"][aria-label*="描述"]').first
             ed.click()
-            ed.type(desc, delay=8)
+            ed.type(desc, delay=8, timeout=300000)
 
         link_box = page.locator('input[type=url]').first
         link_box.fill(rec["link"])

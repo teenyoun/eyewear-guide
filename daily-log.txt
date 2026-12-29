@@ -1533,3 +1533,13 @@
 [2026-12-28 08:00:03] SEO check: All internal links OK.
 [2026-12-28 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-28 08:00:03] ==================================================
+[2026-12-29 08:00:03] ==================================================
+[2026-12-29 08:00:03] Daily maintenance starting...
+[2026-12-29 08:00:03] Found 12 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-29 08:00:03]   Published: the-airy-disk-why-a-smaller-pupil-stops-making-your-vision-sharper.html
+[2026-12-29 08:00:03]   Published: why-316l-frames-survive-sweat-chromium-oxide-molybdenum-and-the-pitting-number.html
+[2026-12-29 08:00:03]   Published: inside-a-dims-lens-how-3-50-d-of-peripheral-defocus-is-built-into-the-surface.html
+[2026-12-29 08:00:03] Sitemap rebuilt (339 URLs). Homepage refreshed (334 articles).
+[2026-12-29 08:00:03] SEO check: All internal links OK.
+[2026-12-29 08:00:03] Maintenance complete. 3 new articles published.
+[2026-12-29 08:00:03] ==================================================
