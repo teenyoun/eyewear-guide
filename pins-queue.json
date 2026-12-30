@@ -2964,5 +2964,86 @@
     "date": "2026-12-30",
     "pin_url": "https://www.pinterest.com/pin/536891047215882350/",
     "description": "A stereo test plate prints the left-eye and right-eye views in the same rectangle and separates them with polarising filters at right angles, so each eye gets only its own channel. The random-dot pattern removes every monocular cue: each view is speckle on its own, and depth appears only when the two fields are correlated. Julesz used computer-generated random dots in 1960 to show that disparity alone produces stereopsis."
+  },
+  {
+    "title": "Corneal Warpage: Why Rubbing Your Eyes Changes a Prescription That Was Right",
+    "image": "pins-batch/pin-493-corneal-warpage.jpg",
+    "link": "https://teenyoun.com/articles/corneal-warpage-why-rubbing-your-eyes-can-change-a-prescription-that-was-right-last-month.html",
+    "status": "pending",
+    "date": "2026-12-31",
+    "pin_url": "",
+    "description": "The cornea supplies about 43 of the eye's 60 dioptres because the largest index step in the whole system sits at the tear film. That makes its power a mechanical property: press on the eye and the front surface changes shape. Rubbing is the common cause. Chronic eye rubbing, as in keratoconus or with allergic itch, can flatten or steepen the front surface enough to move the refraction by a dioptre or more, and the change develops over weeks. The cornea does not forget; topography before and after shows the shift."
+  },
+  {
+    "title": "Two Prisms Do Not Add Like Numbers: Horizontal and Vertical Deviation",
+    "image": "pins-batch/pin-494-two-prisms.jpg",
+    "link": "https://teenyoun.com/articles/two-prisms-do-not-add-like-numbers-how-horizontal-and-vertical-deviation-combine.html",
+    "status": "pending",
+    "date": "2026-12-31",
+    "pin_url": "",
+    "description": "A prism dioptre is a slope, not an angle: one centimetre of deviation at one metre, so the tangent of the deviation equals the prism value over 100. That makes one prism dioptre 0.57 degrees and 10 prism dioptres 5.71 degrees. Because the relation is a tangent, two stacked prisms do not simply add: a horizontal and a vertical component combine as the square root of the sum of squares, and 10 with 10 gives 14.1, not 20. Spectacle prism prescriptions have to be resolved into components before they are ground."
+  },
+  {
+    "title": "Your Eye Is Not Colour-Corrected: The 1.5 Dioptres Between Blue and Red",
+    "image": "pins-batch/pin-495-colour-focus.jpg",
+    "link": "https://teenyoun.com/articles/your-eye-is-not-colour-corrected-the-1-5-dioptres-between-blue-and-red.html",
+    "status": "pending",
+    "date": "2026-12-31",
+    "pin_url": "",
+    "description": "Every transparent material bends short wavelengths more than long ones, and the eye is no exception: at 450 nm the refractive index of cornea and lens is higher than at 650 nm, so blue focuses in front of red. The difference is roughly 1.5 dioptres across the visible spectrum, which is why a red and a blue target cannot both be sharp at once and why blue signs look softer at night. Spectacle lenses add their own dispersion, quoted as the Abbe number; high-index 1.74 resin has a low Abbe number, so the colour spread is worse."
+  },
+  {
+    "title": "The Airy Disk: Why a Smaller Pupil Stops Making Your Vision Sharper",
+    "image": "pins-batch/pin-496-airy-disk.jpg",
+    "link": "https://teenyoun.com/articles/the-airy-disk-why-a-smaller-pupil-stops-making-your-vision-sharper.html",
+    "status": "pending",
+    "date": "2027-01-01",
+    "pin_url": "",
+    "description": "No lens draws a point as a point. A circular aperture diffracts, and the image is an Airy pattern whose core has an angular radius of 1.22 lambda over D. For green light that is about 70 arcseconds at a 2 mm pupil and about 20 arcseconds at 7 mm, so stopping the pupil down improves diffraction only until the neural limit near one arcminute is reached. Below about 2.5 mm the gain is gone and aberrations, not diffraction, set the resolution; above it, spherical aberration rises faster than diffraction falls."
+  },
+  {
+    "title": "Why 316L Frames Survive Sweat: Chromium Oxide and the Pitting Number",
+    "image": "pins-batch/pin-497-316l-sweat.jpg",
+    "link": "https://teenyoun.com/articles/why-316l-frames-survive-sweat-chromium-oxide-molybdenum-and-the-pitting-number.html",
+    "status": "pending",
+    "date": "2027-01-01",
+    "pin_url": "",
+    "description": "Steel becomes stainless when chromium passes about 10.5 per cent, because the surface then grows a chromium(III) oxide film a few nanometres thick that reforms in seconds when scratched. Grade 316L adds 2 to 3 per cent molybdenum, which stabilises that film against chlorides, the reason a pitting resistance equivalent number is quoted. Sweat is the test: chloride concentration and acidity concentrate in crevices such as the hinge screw and the nose pad arm, and that is where pitting starts, not on a flat temple."
+  },
+  {
+    "title": "Axial Length: Why a -8.00 D Prescription Is a Measurement of the Eyeball",
+    "image": "pins-batch/pin-498-axial-length.jpg",
+    "link": "https://teenyoun.com/articles/axial-length-why-a-8-00-d-prescription-is-really-a-measurement-of-the-eyeball.html",
+    "status": "pending",
+    "date": "2027-01-01",
+    "pin_url": "",
+    "description": "A myopic eye has too much power for its length. The eye is about 60 dioptres of power and about 24 mm long, and the two numbers are matched; each extra millimetre of axial length adds roughly 2.5 to 3 dioptres of myopia. That is why a -8.00 D prescription is really a statement about eyeball length rather than about the lens inside it, and why axial length measured by optical biometry is the number used to track progression in children."
+  },
+  {
+    "title": "Reading Saccades: Why Your Eyes Skip a Line and What a Slow Return Costs",
+    "image": "pins-batch/pin-499-reading-saccades.jpg",
+    "link": "https://teenyoun.com/articles/reading-saccades-why-your-eyes-skip-a-line-and-what-a-slow-return-sweep-costs.html",
+    "status": "pending",
+    "date": "2027-01-02",
+    "pin_url": "",
+    "description": "Reading is not a glide. Eye tracking shows fixations of 200 to 250 milliseconds separated by saccades of 20 to 40 milliseconds, during which useful vision is suppressed; a skilled reader lands three to four times a second and takes in only seven to nine character widths per hop. At the end of a line the return sweep has to travel back and down, and if it undershoots the reader lands on the same line again. That regression, not the length of the text, is what most slow-reading complaints describe."
+  },
+  {
+    "title": "Accommodative Esotropia: Why Children Get the Full Plus, Not a Weaker Pair",
+    "image": "pins-batch/pin-500-accommodative-esotropia.jpg",
+    "link": "https://teenyoun.com/articles/accommodative-esotropia-why-children-get-the-full-plus-not-a-weaker-pair.html",
+    "status": "pending",
+    "date": "2027-01-02",
+    "pin_url": "",
+    "description": "A small child who turns one eye in when looking at a picture book often measures at +5.00 dioptres or more, and the glasses are made to that full figure rather than reduced. The reason is that the inward turn is driven by accommodation: the child accommodates to clear a blurred image, and each dioptre of accommodation carries a roughly fixed amount of convergence. Under-correction leaves the accommodation, and therefore the turn, in place, so the full plus is the treatment, not an over-correction."
+  },
+  {
+    "title": "Why Contact Lenses Suddenly Stop Being Comfortable: Deposits and Papillae",
+    "image": "pins-batch/pin-501-contact-lens-deposits.jpg",
+    "link": "https://teenyoun.com/articles/why-contact-lenses-suddenly-stop-being-comfortable-deposits-papillae-and-the-loop.html",
+    "status": "pending",
+    "date": "2027-01-02",
+    "pin_url": "",
+    "description": "Contact lens intolerance rarely arrives all at once. A deposit film builds on the surface, the tear film breaks up sooner, the upper lid drags, and the tarsal conjunctiva reacts with papillae that make the lens feel like grit. The wearer then cuts wear time, the lens dries further, and the loop tightens. The material is often blamed, but the chain usually starts with a surface that is no longer wettable after months of incomplete cleaning or too little tear exchange under a tight-fitting lens."
   }
 ]
