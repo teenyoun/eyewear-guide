@@ -1543,3 +1543,13 @@
 [2026-12-29 08:00:03] SEO check: All internal links OK.
 [2026-12-29 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-29 08:00:03] ==================================================
+[2026-12-30 08:00:02] ==================================================
+[2026-12-30 08:00:02] Daily maintenance starting...
+[2026-12-30 08:00:02] Found 9 pending article(s) in queue. Publishing up to 3 today.
+[2026-12-30 08:00:02]   Published: corneal-warpage-why-rubbing-your-eyes-can-change-a-prescription-that-was-right-last-month.html
+[2026-12-30 08:00:02]   Published: your-eye-is-not-colour-corrected-the-1-5-dioptres-between-blue-and-red.html
+[2026-12-30 08:00:02]   Published: two-prisms-do-not-add-like-numbers-how-horizontal-and-vertical-deviation-combine.html
+[2026-12-30 08:00:02] Sitemap rebuilt (342 URLs). Homepage refreshed (337 articles).
+[2026-12-30 08:00:02] SEO check: All internal links OK.
+[2026-12-30 08:00:02] Maintenance complete. 3 new articles published.
+[2026-12-30 08:00:02] ==================================================
