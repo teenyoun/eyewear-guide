@@ -3045,5 +3045,32 @@
     "date": "2027-01-02",
     "pin_url": "",
     "description": "Contact lens intolerance rarely arrives all at once. A deposit film builds on the surface, the tear film breaks up sooner, the upper lid drags, and the tarsal conjunctiva reacts with papillae that make the lens feel like grit. The wearer then cuts wear time, the lens dries further, and the loop tightens. The material is often blamed, but the chain usually starts with a surface that is no longer wettable after months of incomplete cleaning or too little tear exchange under a tight-fitting lens."
+  },
+  {
+    "title": "Carbon Fibre Frames: Fibre Direction, Resin and Why a Temple Cannot Be Bent",
+    "image": "pins-batch/pin-502-carbon-fibre.jpg",
+    "link": "https://teenyoun.com/articles/carbon-fibre-frames-fibre-direction-resin-and-why-a-temple-cannot-be-bent.html",
+    "status": "pending",
+    "date": "2027-01-03",
+    "pin_url": "",
+    "description": "Carbon fibre is a reinforcement, not a material you can shape on its own. A frame part is a laminate: layers of fibre laid at chosen angles in an epoxy resin, cured under heat and pressure. The fibre carries the load, the resin holds it in place and spreads it between fibres. So stiffness runs along the fibre and drops by an order of magnitude across it, which is why a carbon temple feels rigid yet can split along its length, and why no optician can heat-adjust it the way acetate or TR-90 is adjusted."
+  },
+  {
+    "title": "Benzalkonium Chloride: What a Preservative Does to a Silicone Hydrogel Lens",
+    "image": "pins-batch/pin-503-bak-preservative.jpg",
+    "link": "https://teenyoun.com/articles/benzalkonium-chloride-what-a-preservative-does-to-a-silicone-hydrogel-lens.html",
+    "status": "pending",
+    "date": "2027-01-03",
+    "pin_url": "",
+    "description": "Benzalkonium chloride is a cationic surfactant, and a corneal epithelial membrane is built from much the same lipids as a bacterial one, so at eye-surface concentrations it loosens tight junctions. A silicone hydrogel lens makes the exposure longer: the preservative's hydrocarbon tail dissolves into the lens's hydrophobic siloxane domains, so the lens absorbs the drop and releases it slowly into the post-lens tear film. That reservoir effect is where the fifteen-minute rule before reinserting a lens comes from."
+  },
+  {
+    "title": "Crowding: Why Letters Need Space More Than They Need Size",
+    "image": "pins-batch/pin-504-crowding.jpg",
+    "link": "https://teenyoun.com/articles/crowding-why-letters-need-space-more-than-they-need-size.html",
+    "status": "pending",
+    "date": "2027-01-03",
+    "pin_url": "",
+    "description": "A letter at ten degrees from fixation can be read if it is big enough. Put one neighbour on each side and identification collapses, though size, contrast and sharpness are unchanged. That is crowding, and Bouma's law puts the critical spacing at about half the eccentricity: five degrees at ten degrees out. It is not a blur problem, so enlarging print does not fix it. Spacing does, which matters for low-vision reading and for anyone setting type."
   }
 ]
