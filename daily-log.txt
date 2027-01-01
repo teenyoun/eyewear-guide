@@ -1563,3 +1563,13 @@
 [2026-12-31 08:00:03] SEO check: All internal links OK.
 [2026-12-31 08:00:03] Maintenance complete. 3 new articles published.
 [2026-12-31 08:00:03] ==================================================
+[2027-01-01 08:00:03] ==================================================
+[2027-01-01 08:00:03] Daily maintenance starting...
+[2027-01-01 08:00:03] Found 9 pending article(s) in queue. Publishing up to 3 today.
+[2027-01-01 08:00:03]   Published: bioptic-telescopes-what-2-2-buys-and-what-the-ring-scotoma-costs.html
+[2027-01-01 08:00:03]   Published: macular-pigment-the-yellow-filter-that-was-already-in-your-eye.html
+[2027-01-01 08:00:03]   Published: pregnancy-and-your-prescription-why-the-numbers-move-and-when-to-re-measure.html
+[2027-01-01 08:00:03] Sitemap rebuilt (348 URLs). Homepage refreshed (343 articles).
+[2027-01-01 08:00:03] SEO check: All internal links OK.
+[2027-01-01 08:00:03] Maintenance complete. 3 new articles published.
+[2027-01-01 08:00:03] ==================================================
