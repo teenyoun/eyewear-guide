@@ -1,0 +1,39 @@
+Lutein and zeaxanthin protect the eye in two distinct ways, and it is worth separating them: one is optical and one is chemical. Both depend less on how much you swallow than on how much of it actually ends up at the back of the eye.
+
+Where they sit
+
+Lutein, zeaxanthin and meso-zeaxanthin are dietary carotenoids, and they are the only pigments of their kind that accumulate in the macula, the small central region of the retina that carries the highest cone density. They are packed into the Henle fibre layer and the inner plexiform layer, with concentration peaking at the fovea and falling off steeply within a few degrees of it. This is macular pigment, and it is present from early life. It is not the yellowing of an ageing lens, which comes from modified crystallin proteins (brunescence); that is a different filter, sitting at the front of the eye rather than at the back.
+
+The optical job
+
+Macular pigment absorbs short-wavelength visible light across roughly 400 to 520 nanometres, with a peak near 460 nanometres. Because it lies in the light path just before the photoreceptor outer segments, it acts as a spectral filter at the retinal surface. Two consequences follow. It reduces longitudinal chromatic aberration, the spread of focus between blue and red that every optical system has, by attenuating the short-wavelength end of the spectrum. And it removes the blue component of intraocular scatter before that stray light reaches the cones, which is the mechanism usually invoked when people describe better contrast and less glare.
+
+The amount varies. Measured as optical density (MPOD), it differs several-fold among healthy people. That is why two patients with the same prescription can describe completely different glare discomfort, and why MPOD is measured rather than assumed. The classic in vivo method is heterochromatic flicker photometry: blue and green lights are alternated, the blue appears dimmer at the fovea because the pigment absorbs it, and the subject adjusts the two until the flicker vanishes; the difference between foveal and peripheral settings gives the density. Dual-wavelength autofluorescence and blue-light reflectance imaging do the same job with a camera.
+
+The chemical job
+
+The second role has nothing to do with optics. Carotenoids are antioxidants: they quench singlet oxygen and lipid peroxyl radicals, and blue light is the most photo-oxidative part of the visible spectrum. The retina is unusually rich in polyunsaturated fatty acids and sits in an oxygen-rich environment, which is exactly the setting where a peroxyl radical chain reaction propagates. Having these pigments concentrated where light is focused most strongly is therefore not incidental.
+
+Evidence, honestly
+
+This is where the marketing runs ahead of the data. AREDS2, published in 2013, replaced beta-carotene in the original AREDS formula with 10 mg of lutein plus 2 mg of zeaxanthin. The substitution was made because beta-carotene had been found to raise lung cancer risk in smokers and former smokers. The carotenoids proved safe in that setting, and in the primary analysis the revised formula did not reduce progression further than the original; secondary analyses suggested a possible benefit among participants whose dietary intake of these carotenoids was low.
+
+So the fair statement is modest and conditional: eating enough of these pigments is reasonable, supplementing is a discussion to have with a clinician who knows your macular status, and neither is a substitute for an eye examination.
+
+Which foods
+
+The reliable sources are green leafy vegetables and egg yolk. The highest concentrations are usually listed for cooked spinach, kale, collard greens and turnip or mustard greens; romaine, broccoli and peas are more everyday contributors. Sweet corn and egg yolk carry proportionally more zeaxanthin, while the greens are dominated by lutein. Citrus and some orange-coloured fruit add smaller amounts.
+
+Three practical points matter more than the list. The pigments are fat-soluble, so they are absorbed better from a meal that contains some fat. In plants they sit inside a matrix that is hard to break down, so cooking and chopping improve release. And egg yolk is a particularly effective vehicle, since the lipid is already there.
+
+What lowers it
+
+Smoking has been associated with lower macular pigment density, and so has a diet low in these vegetables. Age itself is not the driver, since the pigment is present from childhood. Individual variation is large, and it is partly genetic.
+
+What they do not do
+
+They do not replace sunglasses. UV is a different band, largely absorbed by the cornea and the lens, and it is not what macular pigment measures. They also do not make a blue-light lens redundant, or the reverse: a filter in front of the eye removes short wavelengths before they enter, at a fixed cut chosen by the manufacturer, while macular pigment absorbs a broad band inside the retina. Neither one builds the other. Wearing blue blockers does not raise MPOD, and no spectacle lens contains an antioxidant layer that quenches singlet oxygen in the tissue behind it.
+
+If there is a single takeaway: lutein and zeaxanthin are not drugs that act on the eye. They are pigments the retina has to be supplied with, and the protection they give is proportional to how much of them you manage to deposit there.
+
+I wrote a longer version with the measurement methods and trial data here: https://teenyoun.com/articles/macular-pigment-the-yellow-filter-that-was-already-in-your-eye.html

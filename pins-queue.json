@@ -3072,5 +3072,32 @@
     "date": "2027-01-03",
     "pin_url": "",
     "description": "A letter at ten degrees from fixation can be read if it is big enough. Put one neighbour on each side and identification collapses, though size, contrast and sharpness are unchanged. That is crowding, and Bouma's law puts the critical spacing at about half the eccentricity: five degrees at ten degrees out. It is not a blur problem, so enlarging print does not fix it. Spacing does, which matters for low-vision reading and for anyone setting type."
+  },
+  {
+    "title": "Macular Pigment: The Yellow Filter That Was Already in Your Eye",
+    "image": "pins-batch/pin-505-macular-pigment.jpg",
+    "link": "https://teenyoun.com/articles/macular-pigment-the-yellow-filter-that-was-already-in-your-eye.html",
+    "status": "pending",
+    "date": "2027-01-04",
+    "pin_url": "",
+    "description": "Blue light does reach the retina, but the centre of it is already screened. Macular pigment is a small set of dietary carotenoids, lutein, zeaxanthin and meso-zeaxanthin, packed into the Henle fibre layer at the very centre of the macula. It absorbs roughly 400 to 520 nanometres with a peak near 460, and its optical density varies several-fold between healthy people, which is why two wearers with the same prescription report different glare. It is not the yellowing lens of age; that is a separate filter that changes over decades."
+  },
+  {
+    "title": "Pregnancy and Your Prescription: Why the Numbers Move",
+    "image": "pins-batch/pin-506-pregnancy-prescription.jpg",
+    "link": "https://teenyoun.com/articles/pregnancy-and-your-prescription-why-the-numbers-move-and-when-to-re-measure.html",
+    "status": "pending",
+    "date": "2027-01-04",
+    "pin_url": "",
+    "description": "The cornea is a hydrogel: the stroma is about 78 per cent water, held slightly dehydrated by the endothelial pump, and anything that shifts that balance shifts the refraction. Pregnancy does. Estrogen and progesterone receptors sit in corneal tissue, fluid retention rises, central corneal thickness increases a little and curvature can steepen. Corneal sensitivity reaches its lowest around week 31, and the tear film leaves many women with dry-eye symptoms. The result is a prescription that measures a quarter or half a dioptre different and fluctuates through the day, which is why a new pair usually waits until several weeks after delivery."
+  },
+  {
+    "title": "From Sheet to Frame: What Actually Happens Inside an Acetate Front",
+    "image": "pins-batch/pin-507-acetate-front.jpg",
+    "link": "https://teenyoun.com/articles/from-sheet-to-frame-what-actually-happens-inside-an-acetate-front.html",
+    "status": "pending",
+    "date": "2027-01-04",
+    "pin_url": "",
+    "description": "Most plastic eyewear is injection moulded: pellets melt, a steel tool fills, a frame drops out. Acetate is not made that way. It arrives as sheet or block, and the front is milled from a clamped stack of sheets, then polished back to shape. That is where a layered tortoise pattern comes from, a cross-section of a laminated block rather than a print, and why the colour runs all the way through and can be re-shaped with heat. Between a fifth and a third of the finished frame is plasticiser, which is why acetate shrinks and clouds over years, and why blanks are dried before cutting."
   }
 ]
